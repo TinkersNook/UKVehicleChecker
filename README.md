@@ -12,6 +12,14 @@ A free Android app for researching a UK used car before you buy it, and keeping 
 - Links to paid history checks. The app buys nothing.
 - Reads a registration from a picture or the camera, on the phone.
 
+## Privacy
+
+- No account, adverts or analytics.
+- Your DVSA details and DVLA key are encrypted on the phone and sent only to DVSA and DVLA.
+- Registrations you search are sent to DVSA, and to DVLA if you saved a DVLA key, together with your own key, so they can link searches to you.
+- Pictures used to read a registration are processed on the phone and not kept.
+- The app is not backed up. Uninstalling it deletes everything.
+
 ## What you need
 
 A DVSA MOT history API key of your own for MOT history, and optionally a DVLA Vehicle Enquiry Service key for tax status.
@@ -23,13 +31,9 @@ NOTE:
 Keys are personal and must not be shared.
 DVSA revokes a key that goes unused for 90 days.
 
-## Privacy
+The links are also included within the app after it has been installed.
 
-- No account, adverts or analytics.
-- Your DVSA details and DVLA key are encrypted on the phone and sent only to DVSA and DVLA.
-- Registrations you search are sent to DVSA, and to DVLA if you saved a DVLA key, together with your own key, so they can link searches to you.
-- Pictures used to read a registration are processed on the phone and not kept.
-- The app is not backed up. Uninstalling it deletes everything.
+<img width="360" height="981" alt="image" src="https://github.com/user-attachments/assets/4e0da889-326d-4297-a868-0492e51c8599" />
 
 ## Install
 
@@ -51,6 +55,4 @@ Vehicle data comes from DVSA under the Open Government Licence v3.0. Third-party
 
 Not affiliated with or endorsed by DVSA, DVLA or GOV.UK, or by any provider the app links to. The app gives general guidance, not advice about a particular car and does not say whether a car is safe to buy. A missing record is not a clean result.
 
-
-<img width="360" height="981" alt="image" src="https://github.com/user-attachments/assets/4e0da889-326d-4297-a868-0492e51c8599" />
 
