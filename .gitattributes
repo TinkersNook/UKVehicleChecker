@@ -1,0 +1,13 @@
+# Let git keep line endings consistent, whatever editor or script made the file.
+* text=auto
+
+# Windows scripts use CRLF; the Gradle wrapper script for Linux and macOS must stay LF.
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+gradlew text eol=lf
+
+# Never touch binary files.
+*.png binary
+*.webp binary
+*.jar binary
+*.traineddata binary

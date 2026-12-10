@@ -1,0 +1,29 @@
+# Gradle and Android Studio
+.gradle/
+build/
+/captures
+.externalNativeBuild
+.cxx
+.idea/
+*.iml
+local.properties
+.DS_Store
+Thumbs.db
+
+# Signing and secrets: never commit
+keystore.properties
+*.jks
+*.keystore
+
+# Build outputs and logs
+*.apk
+*.aab
+*.log
+*.hprof
+
+# Private working files: kept in the project folder, not published
+HANDOFF.md
+SIGNING.md
+check-signing.ps1
+copy-to-github.ps1
+design/
